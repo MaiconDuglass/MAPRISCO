@@ -431,11 +431,11 @@ psycopg2-binary==2.9.7
 ## 👥 Informações do Projeto
 
 - **Disciplina**: Trabalho de Conclusão de Curso
-- **Curso**: [Nome do Curso]
-- **Instituição**: [Nome da Instituição]
-- **Desenvolvedor**: [Seu Nome]
-- **Orientador**: [Nome do Orientador]
-- **Data**: Abril 2026
+- **Curso**: Bacharelado em Análise e Desenvolvimento de Sistemas
+- **Instituição**: UNIFADESA - Centro Universitário para o Desenvolvimento Sustentável da Amazônia (Parauapebas-PA)
+- **Desenvolvedor**: Maicon Douglas Bonifacio Borges
+- **Orientadora**: Prof.ª Esp. Sara Debora Carvalho Cerqueira
+- **Apresentação**: Novembro de 2026
 - **Versão**: 1.0.0
 
 ## 📄 Conclusão
