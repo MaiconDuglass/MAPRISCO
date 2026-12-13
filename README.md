@@ -431,7 +431,7 @@ psycopg2-binary==2.9.7
 ## 👥 Informações do Projeto
 
 - **Disciplina**: Trabalho de Conclusão de Curso
-- **Curso**: Bacharelado em Análise e Desenvolvimento de Sistemas
+- **Curso**: Tecnologia em Análise e Desenvolvimento de Sistemas (Tecnólogo)
 - **Instituição**: UNIFADESA - Centro Universitário para o Desenvolvimento Sustentável da Amazônia (Parauapebas-PA)
 - **Desenvolvedor**: Maicon Douglas Bonifacio Borges
 - **Orientadora**: Prof.ª Esp. Sara Debora Carvalho Cerqueira
